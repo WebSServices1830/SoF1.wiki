@@ -13,7 +13,7 @@ Nuestro grupo de desarrollo se llama **S**o **F1**.
 
 ### Michael Andrés Vargas
 
-![](https://avatars0.githubusercontent.com/u/35834018?s=400&u=9c16495a0f80317288daae9fc19b0d45fe982aa2&v=4)
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/23915523_1764002603611447_7098741139660777400_n.jpg?_nc_cat=0&oh=e1e759deb3d8453233ba67be954e6d4e&oe=5BCA5867)
 
 Estudiante de Octavo semestre de **I**ngeniería de **S**istemas, intereses en Arquitectura y Construcción de Software. 
 Manejo de lenguajes de programación: **C++, Typescript, Angular, Java, SQL. Pasatiempos Fútbol, Naipes, Acondicionamiento Físico, Kick Boxing.**
