@@ -1,6 +1,6 @@
 
 ## ¿Cómo nos hacemos llamar?
-Nuestro grupo de desarrollo se llama **S**o **F1**.
+Nuestro grupo de desarrollo se llama **S**o**F1**.
 
 ## Nombre del proyecto
 **SOF1-RT**, una aplicación que modernizará la forma en que solicitamos servicios
@@ -26,6 +26,13 @@ Manejo de lenguajes de programación: **C++, Typescript, Angular, Java, SQL. Pas
 
 Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería de Sistemas y computación, de la Pontificia Universidad Javeriana. Posee conocimiento en lenguajes de programación como Java, C++, Python. Adicional mente tiene gusto por el ciclismo
 
+### Christian Rojas Díaz
+
+![](https://avatars2.githubusercontent.com/u/30396992?v=4&u=20ab63c87a1e5132b1b2eb9bc1075880dd8b8a56&s=150)
+
+Estudiante de octavo semestre de Ingeniería de Sistemas en la Pontifica Universidad Javeriana, mi interés principal en la carrera es la construcción de software. Externo a la carrera me apasiona fútbol sala, la música, y el anime.
+
+Lenguajes de programacion:  Java, angular, php, SQL, C++.
 
 ### Andrés Felipe Rodríguez Ortega
 
