@@ -3,7 +3,7 @@
 Nuestro grupo de desarrollo se llama **S**o **F1**.
 
 ## Nombre del proyecto
------, una aplicación que modernizará la forma en que solicitamos servicios
+**SOF1-RT**, una aplicación que modernizará la forma en que solicitamos servicios
 
 
 
@@ -18,3 +18,7 @@ Nuestro grupo de desarrollo se llama **S**o **F1**.
 Estudiante de Octavo semestre de **I**ngeniería de **S**istemas, intereses en Arquitectura y Construcción de Software. 
 Manejo de lenguajes de programación: **C++, Typescript, Angular, Java, SQL. Pasatiempos Fútbol, Naipes, Acondicionamiento Físico, Kick Boxing.**
 
+***
+
+### Nicolás Méndez González
+![Nicolás Mendez](https://avatars1.githubusercontent.com/u/22514358?s=460&v=4)
