@@ -1,0 +1,1 @@
+Estudiante de octavo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Entre los lenguajes de programación dominados por el estudiante se encuentran C++, C, Java, Python, Php. Los intereses personales de Andrés son el anime, los videojuegos y pasar el tiempo con su sobrina.
