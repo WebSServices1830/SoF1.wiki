@@ -2,7 +2,7 @@
 
 [¿Quiénes somos?](https://github.com/WebSServices1830/SoF1/wiki/Presentaci%C3%B3n-Grupo-de-trabajo)
 
-A continuación nuestros diagramas de Diseño,
+##Diagramas de Diseño,
 
 ###Diagrama de Casos de Uso:
 
