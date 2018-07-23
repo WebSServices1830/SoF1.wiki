@@ -5,7 +5,7 @@ Nuestro grupo de desarrollo se llama **S**o **F1**.
 ## Nombre del proyecto
 **SOF1-RT**, una aplicación que modernizará la forma en que solicitamos servicios
 
-
+**
 
 ## Integrantes
 
@@ -18,7 +18,10 @@ Nuestro grupo de desarrollo se llama **S**o **F1**.
 Estudiante de Octavo semestre de **I**ngeniería de **S**istemas, intereses en Arquitectura y Construcción de Software. 
 Manejo de lenguajes de programación: **C++, Typescript, Angular, Java, SQL. Pasatiempos Fútbol, Naipes, Acondicionamiento Físico, Kick Boxing.**
 
-***
+
 
 ### Nicolás Méndez González
+
 ![Nicolás Mendez](https://avatars1.githubusercontent.com/u/22514358?s=460&v=4)
+
+Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería de Sistemas y computación, de la Pontificia Universidad Javeriana. Posee conocimiento en lenguajes de programación como Java, C++, Python. Adicional mente tiene gusto por el ciclismo
