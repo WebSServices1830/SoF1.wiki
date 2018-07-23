@@ -37,4 +37,5 @@ Lenguajes de programacion:  Java, angular, php, SQL, C++.
 ### Andrés Felipe Rodríguez Ortega
 
 ![Andrés Rodríguez](https://avatars1.githubusercontent.com/u/11318975?s=400u=3308656f935b0efd75b0b276b3a639d485a327d7&v=4)
+
 Estudiante de octavo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Entre los lenguajes de programación dominados por el estudiante se encuentran C++, C, Java, Python, Php. Los intereses personales de Andrés son el anime, los videojuegos y pasar el tiempo con su sobrina.
