@@ -5,7 +5,8 @@ Nuestro grupo de desarrollo se llama **S**o**F1**.
 ## Nombre del proyecto
 **SOF1-RT**, una aplicación que modernizará la forma en que solicitamos servicios
 
-**
+
+***
 
 ## Integrantes
 
