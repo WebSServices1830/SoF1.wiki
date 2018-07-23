@@ -5,9 +5,13 @@
 A continuación nuestros diagramas de Diseño,
 
 ###Diagrama de Casos de Uso:
-![Diagrama de Casos de Uso](https://avatars0.githubusercontent.com/u/35834018?s=400&u=9c16495a0f80317288daae9fc19b0d45fe982aa2&v=4)
+
+![Diagrama de Casos de Uso](https://github.com/WebSServices1830/SoF1/blob/master/Casos%20de%20Uso.png?raw=true)
+
 
 ###Diagrama de Clases:
-![Diagrama de Clases](https://avatars0.githubusercontent.com/u/35834018?s=400&u=9c16495a0f80317288daae9fc19b0d45fe982aa2&v=4)
+
+![Diagrama de Clases](https://github.com/WebSServices1830/SoF1/blob/master/Diagrama%20de%20clases.png?raw=true)
+
 
  A la derecha puede ver las diferentes páginas de la Wiki.
