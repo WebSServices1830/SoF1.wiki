@@ -29,5 +29,5 @@ Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería 
 
 ### Andrés Felipe Rodríguez Ortega
 
-![Andrés Rodríguez](https://www.facebook.com/photo.php?fbid=10208017422807542&set=a.1529682196154.68574.1057681119&type=3&theater)
+![Andrés Rodríguez]
 Estudiante de octavo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Entre los lenguajes de programación dominados por el estudiante se encuentran C++, C, Java, Python, Php. Los intereses personales de Andrés son el anime, los videojuegos y pasar el tiempo con su sobrina.
