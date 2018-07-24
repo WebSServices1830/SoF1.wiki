@@ -3,7 +3,8 @@
 
 [¿Quiénes somos?](https://github.com/WebSServices1830/SoF1/wiki/Presentaci%C3%B3n-Grupo-de-trabajo)
 
-## Diagramas de Diseño,
+## Diagramas de Diseño
+[Diagramas de Diseño](https://github.com/WebSServices1830/SoF1/wiki/Diagramas-de-Dise%C3%B1o)
 
 ### Diagrama de Casos de Uso:
 
