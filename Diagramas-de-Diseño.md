@@ -8,3 +8,8 @@
 
 ![Diagrama de Clases](https://github.com/WebSServices1830/SoF1/blob/master/Diagrama%20de%20clases.png?raw=true)
 
+
+### Diagrama de Despliegue:
+
+![Diagrama de Despliegue](https://github.com/WebSServices1830/SoF1/blob/master/Diagrama%20de%20Despliegue.png?raw=true)
+
