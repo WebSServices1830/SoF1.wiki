@@ -8,7 +8,7 @@
 
 ### Diagrama de Componentes:
 
-![Diagrama de Componentes](https://github.com/WebSServices1830/SoF1/blob/master/Diagrama%20de%20Componente.png?raw=true)
+![Diagrama de Componentes](https://github.com/WebSServices1830/SoF1/blob/master/Diagrama%20de%20Componentes.png?raw=true)
 
 ### Diagrama de Despliegue:
 
