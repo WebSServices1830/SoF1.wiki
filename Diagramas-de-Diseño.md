@@ -1,6 +1,6 @@
 ### Diagrama de Clases:
 
-![Diagrama de Clases](https://github.com/WebSServices1830/SoF1/blob/master/Entreglables/Diagrama%20de%20clases.png?raw=true)
+![Diagrama de Clases](https://github.com/WebSServices1830/SoF1/blob/master/Entregables/Diagrama%20de%20Clases.png?raw=true)
 
 ### Diagrama de Casos de Uso:
 
